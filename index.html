@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einfach KI! Spickzettel</title>
+<meta name="claude:search" content="Sammlung kostenloser deutscher KI-Spickzettel des TikTok-Kanals Einfach KI!. Man tippt das Wort aus dem Video in ein Kommentarfeld und bekommt die passende Anleitung zu ChatGPT, Claude, Betrugsschutz oder Verträgen, mit Sätzen zum Kopieren und einem Bild zum Speichern. Helles, schlichtes Design mit großen Schriften. Anleitungen, Checklisten, Prompt-Sammlung.">
+<style>
+/* VOICE alltäglich, ruhig, für Leute ab 40 ohne Vorwissen
+   IDEA das Kommentarfeld aus dem Video: Wort eintippen, Spickzettel kommt
+   PICTURE das große dunkle Kommentarfeld, darunter die echten Blätter
+   COLOUR immer hell (Marke Einfach KI!): Weiß und Schwarz, Magenta aus den Spickzetteln nur auf dem Wichtigsten
+   TYPE Systemschrift (San Francisco), groß und fett
+   LAYOUT Frage, Feld, Blätter; am Handy eine Spalte */
+:root{color-scheme:light;--bg:#fff;--ink:#1d1d1f;--leise:#5f5f65;--fl:#f2f2f5;--blatt:#fff;--rand:#dcdce2;--akz:#b81cc9;--feld:#1d1d1f}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--akz);outline-offset:3px}
+header,main,footer{max-width:1160px;margin:auto;padding-inline:max(20px,4vw)}
+header{padding-block:18px;display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.02em;font-size:20px}
+header a{white-space:nowrap;display:flex;align-items:center;gap:12px;text-decoration:none}
+#gesamt{flex:none;margin:0 0 0 auto;background:var(--fl);border-radius:22px;padding:8px 16px;font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--leise);white-space:nowrap}
+#gesamt b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+header img{width:48px;height:48px;border-radius:50%}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.03;letter-spacing:-.045em;font-weight:800;margin:clamp(20px,5vw,56px) 0 12px;text-wrap:balance}
+.unter{font-size:clamp(19px,2.2vw,23px);color:var(--leise);margin:0 0 26px;max-width:34em;text-wrap:pretty}
+form{display:flex;align-items:center;gap:12px;background:var(--feld);color:#fff;border-radius:48px;padding:12px;max-width:720px;box-shadow:0 18px 44px rgb(30 34 60/.2)}
+form img{width:64px;height:64px;border-radius:50%;flex:none}
+form input{flex:1;background:none;border:0;outline:0;color:#fff;font-size:clamp(24px,4vw,34px);font-weight:700;letter-spacing:-.02em;height:64px;width:100%;text-transform:uppercase}
+form input::placeholder{color:#b4b4bc;font-weight:600;text-transform:none;opacity:1}
+form:focus-within{outline:3px solid var(--akz);outline-offset:3px}
+form button{flex:none;width:64px;height:64px;border:0;border-radius:50%;background:#b81cc9;color:#fff;display:grid;place-items:center;cursor:pointer}
+form button:hover{background:#9d14ad}
+form svg{width:32px;height:32px}
+.bsp{margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;color:var(--leise)}
+.wort{display:inline-block;background:var(--feld);color:#fff;border-radius:22px;padding:4px 15px;font-weight:700;font-size:17px;letter-spacing:-.01em;line-height:1.5}
+.bsp a{text-decoration:none;padding-block:7px}
+.bsp a:hover{background:#b81cc9}
+.kat{display:flex;flex-wrap:wrap;gap:8px;margin:clamp(36px,6vw,64px) 0 20px}
+.kat button{border:1.5px solid var(--rand);background:none;border-radius:24px;min-height:46px;padding:0 18px;font-size:17px;font-weight:600;cursor:pointer}
+.kat button:hover{border-color:var(--ink)}
+.kat [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.leerm{background:var(--fl);border-radius:28px;padding:28px;font-size:20px;margin:0}
+#liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:18px}
+#liste li>a{display:flex;flex-direction:column;align-items:flex-start;height:100%;background:var(--fl);border-radius:30px;padding:22px 22px 0;text-decoration:none;overflow:hidden}
+#liste strong{font-size:28px;line-height:1.08;letter-spacing:-.035em;font-weight:780;margin:14px 0 8px;text-wrap:balance;hyphens:manual}
+.g{color:var(--akz)}
+.kurz{color:var(--leise);font-size:17px;line-height:1.4;margin-bottom:20px}
+#liste img{display:block;width:100%;height:150px;object-fit:cover;object-position:top;margin-top:auto;border-radius:16px 16px 0 0;box-shadow:0 0 0 1px rgb(0 0 0/.06),0 -6px 24px rgb(30 34 60/.1);transition:transform .3s cubic-bezier(.2,.8,.2,1);transform:translateY(10px)}
+#liste a:hover img{transform:none}
+article{max-width:760px;margin:clamp(12px,4vw,40px) auto 0}
+#zahlen{max-width:760px;margin:clamp(12px,4vw,40px) auto 0}
+#zahlen h3{font-size:25px;letter-spacing:-.025em;margin:36px 0 8px}
+#zgross{margin:26px 0 0}
+#zgross div{background:var(--fl);border-radius:26px;padding:20px}
+#zgross dt{color:var(--leise);font-size:17px}
+#zgross dd{margin:0;font-size:72px;font-weight:800;letter-spacing:-.045em;line-height:1.1;font-variant-numeric:tabular-nums}
+#zgross div:first-child dd{color:var(--akz)}
+#zliste{list-style:none;margin:0;padding:0}
+#zliste li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--rand)}
+#zliste b{font-size:22px;font-variant-numeric:tabular-nums}
+article h2,#zahlen h2{font-size:clamp(36px,6.4vw,58px);line-height:1.04;letter-spacing:-.045em;font-weight:800;margin:18px 0 12px;text-wrap:balance}
+article h2:focus-visible,#zahlen h2:focus-visible{outline:0}
+.lead{font-size:21px;line-height:1.4;color:var(--leise);margin:0}
+.lead b{color:var(--ink)}
+.tun{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 4px}
+.knopf,.zur{min-height:54px;border-radius:27px;padding:0 26px;display:inline-flex;align-items:center;font-weight:700;text-decoration:none}
+.knopf{background:#b81cc9;color:#fff}
+.knopf:hover{background:#9d14ad}
+.zur{background:var(--fl)}
+.melde{margin:8px 0 0;color:var(--leise);font-size:17px}
+.melde:empty{display:none}
+.card,.cut{background:var(--fl);border-radius:30px;padding:24px clamp(18px,4vw,30px);margin-top:16px}
+.card h3{font-size:25px;line-height:1.15;letter-spacing:-.025em;margin:0 0 12px}
+.card>div:first-child{margin-top:0}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{position:relative;padding-left:30px;margin-top:12px}
+.chk li::before{content:"";position:absolute;left:4px;top:.58em;width:9px;height:9px;border-radius:50%;background:var(--akz)}
+.chk .num{display:flex;gap:14px;padding-left:0}
+.chk .num::before{content:none}
+.num>span{padding-top:4px}
+.chk.no li::before{content:"✕";background:none;color:#d70015;font-weight:800;top:0;left:2px;width:auto;height:auto}
+.step,.row{display:flex;gap:14px;margin-top:16px}
+.row:not(:has(.n)){display:block}
+.n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;font-size:18px;display:grid;place-items:center}
+.step>:last-child,.row>:last-child{flex:1}
+.t{font-weight:680;padding-top:4px}
+.s,.sk,.big{color:var(--leise);font-size:17px}
+.prompt{background:var(--blatt);border:1px solid var(--rand);border-radius:20px;padding:16px 18px;margin-top:12px}
+.prompt p{margin:0 0 12px;overflow-wrap:anywhere}
+.kop{border:0;background:var(--ink);color:var(--bg);border-radius:22px;min-height:44px;padding:0 20px;font-weight:700;font-size:17px;cursor:pointer}
+.tbl{width:100%;border-collapse:collapse}
+.tbl td{padding:12px 0;border-bottom:1px solid var(--rand);vertical-align:bottom}
+.tbl td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.leer{display:inline-block;width:min(120px,24vw);border-bottom:2px solid var(--rand)}
+.line{height:34px;border-bottom:2px solid var(--rand);margin-bottom:12px}
+.cut{display:flex;gap:16px;background:none;border:2px dashed var(--rand)}
+article a[href^=http]{overflow-wrap:anywhere;color:var(--akz)}
+footer{margin-top:clamp(48px,8vw,90px);padding-block:26px 40px;border-top:1px solid var(--rand);color:var(--leise);font-size:17px}
+.recht h3{font-size:25px;line-height:1.15;letter-spacing:-.025em;margin:32px 0 6px}
+.recht p{margin:0 0 14px}
+footer .fuss{display:flex;gap:24px}
+.fuss a{padding-block:10px}
+footer p{margin:0 0 8px;max-width:44em}
+@media(max-width:600px){header,header a{gap:8px}#gesamt{font-size:16px;padding:7px 12px}form{padding:9px;gap:10px}form img,form button{width:54px;height:54px}form input{height:54px}.kat{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px;scrollbar-width:none}.kat button{flex:none}.tun>*{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><a href="#start"><img src="bild/logo.png" alt="" width="48" height="48">Einfach KI!</a><p id="gesamt"><b>0</b> Besucher</p></header>
+<main>
+<section id="start">
+<h1>Welches Wort stand im Video?</h1>
+<p class="unter">Tipp es hier ein, und dein Spickzettel geht auf. Kostenlos und ohne Anmeldung.</p>
+<form id="f" autocomplete="off"><img src="bild/logo.png" alt="" width="64" height="64"><input id="wort" type="text" placeholder="Dein Wort" aria-label="Wort aus dem Video" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="40"><button type="submit" aria-label="Spickzettel öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></form>
+<div class="bsp"><span>Zum Beispiel</span><a class="wort" href="#fernseher">FERNSEHER</a><a class="wort" href="#reels">REELS</a></div>
+<div class="kat" role="group" aria-label="Nach Thema zeigen"><button type="button" data-k="" aria-pressed="true">Alle 11</button><button type="button" data-k="besser" aria-pressed="false">Bessere Antworten</button><button type="button" data-k="daten" aria-pressed="false">Datenschutz</button><button type="button" data-k="claude" aria-pressed="false">Claude und Apps</button><button type="button" data-k="fotos" aria-pressed="false">Fotos und Familie</button></div>
+<p class="leerm" role="status" hidden></p>
+<ul id="liste">
+<li data-k="claude" data-w="welten" data-s="welten claude baut filmwelten such dir eine nummer aus und haeng den satz an deine idee an so faengst du anprogrammier mir eine kurze animation als webseite hochformat 10 sekunden als endlosschleife zu sehen ist deine idee z b eine rakete mit einer katze der stil satz 1 bis 9kopierendie 9 stile1papier  wie aus buntem papier ausgeschnitten mehrere schichten weiche schatten leicht ruckelig wie stopmotion2kreide  mit kreide auf eine gruene schultafel gezeichnet die linien malen sich nach und nach selbst3pixel  wie ein altes videospiel grobe pixel wenige farben punktestand und muenzen4knete  in 3d aus knete mit fingerabdruecken kleinen dellen und warmem licht5comic  wie ein comic dicke schwarze linien rasterpunkte und grosse woerter wie wusch6neon  nur aus leuchtenden neonroehren vor schwarz flug durch einen lichttunnel7oelbild  wie ein altes oelgemaelde mit sichtbaren pinselstrichen und wirbelndem sternenhimmel8glas  in 3d aus buntem durchsichtigem glas auf hellem hintergrund mit lichtbrechung9kino  in 3d wie im kinofilm echtes metall hartes sonnenlicht staub kamera faehrt langsam herumehrlich gesagteine einfache animation kannst du direkt in der claudeapp ausprobieren httpsclaudeaiso aufwendig wie im video wird es nicht mit einem satz dafuer hat claude code lange gearbeitet und vieles mehrmals verbessert claude code gibt es nur im bezahlten abogefaellt dir etwas nicht sag genau was der hintergrund ist zu dunkel statt mach es schoener"><a href="#welten"><span class="wort">1 BIS 9</span><strong>Claude baut <span class="g">Filmwelten.</span></strong><span class="kurz">Such dir eine Nummer aus und häng den Satz an deine Idee an.</span><img src="bild/v35.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="daten" data-w="speicher" data-s="speicher was chatgpt speichert chatgpt kann sich dinge ueber dich merken mit diesen schaltern bestimmst du selbst geprueft in der openaihilfe 1 erinnerungen ansehen und loeschen einstellungen  personalisierung  erinnerungen gedaechtnis verwalten  einzelne eintraege loeschen oder chatgpt schreiben vergiss dass  wichtig einen chat loeschen loescht eine gespeicherte erinnerung nicht unbedingt 2 alte chats nicht mitlesen lassen einstellungen  personalisierung  erinnerung der schalter fuer den chatverlauf in der openaihilfe chatverlauf beruecksichtigen englisch reference chat history in der eu ist er anfangs aus hast du ihn eingeschaltet und schaltest ihn wieder aus wird das daraus gelernte innerhalb von 30 tagen geloescht deine chats selbst bleiben 3 nicht fuers training nutzen einstellungen  datenkontrollen  das modell fuer alle verbessern ausschalten bei free plus und pro ist es normalerweise an fuer privates temporaerer chat kein verlauf keine erinnerungen kein training openai kann eine kopie bis zu 30 tage aus sicherheitsgruenden aufbewahren gut zu wissen menuenamen koennen je nach appversion etwas anders heissen quelle helpopenaicom memory data controls temporary chat  stand dezember 2026"><a href="#speicher"><span class="wort">SPEICHER</span><strong>Was ChatGPT <span class="g">speichert.</span></strong><span class="kurz">ChatGPT kann sich Dinge über dich merken. Mit diesen Schaltern bestimmst du selbst. Geprüft in der OpenAI-Hilfe.</span><img src="bild/v30.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="claude" data-w="reels" data-s="reels claude baut deine reels mehrere helfer arbeiten gleichzeitig du schaust am ende drueber so geht es schritt fuer schritt das brauchst du die claudeapp fuer mac oder windows httpsclaudecomdownload und ein bezahltes abo z b pro im gratistarif ist claude code nicht dabei einen ordner mit deinen clips fotos und ideen so startest du 1claudeapp oeffnen  zum bereich code wechseln  deinen ordner auswaehlen 2den auftrag unten eintippen und   ausfuellen 3claude fragt bevor es etwas aendert lies kurz mit und erlaube nur was du verstehst der auftragbau mir aus diesem ordner 3 reels im hochformat 1080  1920 je 30 sekunden thema  fuer wen  zeig mir zuerst fuer jedes reel den ersten satz und den ablauf warte auf mein okay starte danach mehrere helfer gleichzeitig einen pro reel pausen rausschneiden untertitel wort fuer wort musik leiser unter die stimme zum schluss prueft ein eigener helfer jedes reel bild fuer bild verdeckt text ein gesicht stimmen die untertitel fehler gleich reparieren sag mir ehrlich was nicht geklappt hatkopieren ehrlich gesagt stimme und musik kommen nicht von claude selbst sprich selbst ein oder nutze z b elevenlabs nimm nur musik die du verwenden darfst es dauert laenger als im video und der erste versuch ist selten perfekt sag dann genau was anders sein soll viele helfer verbrauchen dein abolimit schneller fang mit 1 bis 3 reels an mit ki gemacht beim posten kigenerierte inhalte einschalten"><a href="#reels"><span class="wort">REELS</span><strong>Claude baut <span class="g">deine Reels.</span></strong><span class="kurz">Mehrere Helfer arbeiten gleichzeitig, du schaust am Ende drüber. So geht es Schritt für Schritt.</span><img src="bild/v34.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="fotos" data-w="foto" data-s="foto raeumliche szenen aus einem flachen foto wird ein bild mit tiefe  mit ki geprueft in der applehilfe apple vision pro ab visionos 26 1in der brille die fotosapp oeffnen und ein foto antippen 2oben rechts auf den knopf fuer raeumliche szenen tippen 3kopf bewegen  das bild bewegt sich mit nochmal tippen  wieder flach iphone ab ios 26 fotosapp foto oeffnen symbol fuer raeumliche szene antippen iphone leicht neigen sperrbildschirm beim hintergrundfoto die raeumliche szene einschalten bei passenden fotos so klappt es am besten eine klare person vorne hintergrund dahinter  z b familie am see wichtig die ki ergaenzt bildteile die es im original nicht gibt gut zu wissen quelle supportapplecom raeumliche szenen stand dezember 2026 menues koennen sich mit updates aendern"><a href="#foto"><span class="wort">FOTO</span><strong>Räumliche <span class="g">Szenen.</span></strong><span class="kurz">Aus einem flachen Foto wird ein Bild mit Tiefe – mit KI. Geprüft in der Apple-Hilfe.</span><img src="bild/v31.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="claude" data-w="fernseher" data-s="fernseher claude raeumt deinen fernseher auf werbung weg unnuetze apps aus ein ruhiger neuer startbildschirm claude tippt die befehle  du musst nicht programmieren das brauchst du einen fernseher mit android tv oder google tv steht unter einstellungen  ueber einen computer im selben wlan und claude code gehoert zu einem bezahlten claudeabo die kostenlose anleitung cleanyourtv githubcomgathin23cleanyourtv datei promptmd schritt 1  am fernseher einstellungen  ueber  7 auf build druecken  du bist jetzt entwickler in den entwickleroptionen usbdebugging und netzwerkdebugging einschalten schritt 2  am computer claude code oeffnen den text aus promptmd einfuegen und dein fernsehermodell dazuschreiben schritt 3 bis 5 3am fernseher erscheint debugging zulassen  zulassen 4claude fragt welche apps du wirklich nutzt  einfach abhaken 5claude schaltet werbung und unnuetze apps ab nicht geloescht und baut den neuen startbildschirm dauer ca 15 minuten danach debugging wieder ausschalten entwickleroptionen zurueck geht es jederzeit ueber die fernsehereinstellungen gut zu wissen fire tv nur werbung und apps abschalten andere fernsehersysteme werden laut projekt nicht unterstuetzt stand dezember 2026"><a href="#fernseher"><span class="wort">FERNSEHER</span><strong>Claude räumt deinen <span class="g">Fernseher auf.</span></strong><span class="kurz">Werbung weg, unnütze Apps aus, ein ruhiger neuer Startbildschirm. Claude tippt die Befehle – du musst nicht programmieren.</span><img src="bild/v32.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="besser" data-w="route" data-s="route 3 stopps zur guten antwort schreib diese drei teile in deine frage  klappt in chatgpt claude und jeder anderen ki je genauer desto besser stopp 1  gib der ki eine rolle du bist ein geduldiger reiseberater  du bist ein gartenprofi  du bist ein freundlicher koch stopp 2  sag genau was du willst wer was wann wie viel  z b ein ruhiger tagesausflug mit dem zug zu zweit stopp 3  sag wie die antwort aussehen soll als liste mit uhrzeiten  als tabelle  in 5 kurzen saetzen alles zusammen  zum abschreiben du bist ein geduldiger reiseberater plane einen ruhigen tagesausflug mit dem zug fuer zwei personen antworte als liste mit uhrzeitenkopieren passt es noch nicht sag einfach was fehlt kuerzer mit preisen ohne treppen die ki bessert nach"><a href="#route"><span class="wort">ROUTE</span><strong>3 Stopps zur <span class="g">guten Antwort.</span></strong><span class="kurz">Schreib diese drei Teile in deine Frage – klappt in ChatGPT, Claude und jeder anderen KI. Je genauer, desto besser.</span><img src="bild/v29.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="claude" data-w="taste" data-s="taste alle kitasten claude erscheint ueber jedem programm  mit einem doppeltipp in jedem plan auch kostenlos geprueft in der claudehilfe claudeschnelleingabe claudeapp fuer mac  optionstaste zweimal tippen  das claudefeld erscheint egal in welchem programm rahmen aufziehen klicken und ziehen  claude sieht genau diesen ausschnitt fenster anklicken  claude haengt seinen inhalt an deine frage an feststelltaste  diktieren vorher einschalten ab macos 14 taste umstellen claude  einstellungen  desktopapp  schnellzugrifftastenkombination optionstaste doppeltippen optionstaste  leertaste oder eigene chatgpt die chatgptapp fuer mac hat ein eigenes schnellfenster begleitfenster die taste steht in den einstellungen der app  je nach version wichtig der mac fragt nach erlaubnis bildschirmaufnahme und bedienungshilfen systemeinstellungen  datenschutz  sicherheit ab macos 12 menues koennen sich aendern quelle supportclaudecom stand dezember 2026"><a href="#taste"><span class="wort">TASTE</span><strong>Alle <span class="g">KI-Tasten.</span></strong><span class="kurz">Claude erscheint über jedem Programm – mit einem Doppeltipp. In jedem Plan, auch kostenlos. Geprüft in der Claude-Hilfe.</span><img src="bild/v28.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="claude" data-w="uhr" data-s="uhr 10 fragen fuer deine uhr einfach auf der apple watch fragen  kein handy kein laptop kostenlos in jedem plan ab watchos 26 so gehts am iphone die neueste claudeapp oeffnen und anmelden fehlt claude auf der uhr watchapp am iphone  claude  installieren auf der uhr claude oeffnen  neue sitzung  einfach sprechen stimme sprache und tempo aenderst du in den einstellungen probier diese 10 fragen1was kann ich heute abend mit nudeln tomaten und feta kochen2wie lange muss ein weiches fruehstuecksei kochen3wie viel sind 15 prozent trinkgeld von 64 euro4uebersetze ins englische wo ist der naechste bahnhof5gib mir drei geschenkideen fuer meine mutter unter 30 euro6wie bekomme ich einen rotweinfleck aus dem teppich7formulier eine kurze freundliche absage fuer morgen abend8erklaer mir ganz einfach was ist eine cloud9was steht heute in meinem kalender10erzaehl einen kurzen witz fuer kinder gut zu wissen termine und erinnerungen kann claude auf der uhr nur lesen nicht anlegen etwa alle 14 tage braucht die uhr dein iphone in der naehe nichts geheimes diktieren keine passwoerter pins oder kontonummern auch die ki kann sich irren menues koennen sich aendern quelle supportclaudecom stand dezember 2026"><a href="#uhr"><span class="wort">UHR</span><strong>10 Fragen für deine <span class="g">Uhr.</span></strong><span class="kurz">Einfach auf der Apple Watch fragen – kein Handy, kein Laptop. Kostenlos in jedem Plan, ab watchOS 26.</span><img src="bild/v23.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="claude" data-w="skills" data-s="skills gratisskills fuer claude skills sind anleitungen die claude neue faehigkeiten beibringen anthropic stellt sie kostenlos auf github githubcomanthropicsskills  schritte geprueft in der claudehilfe so schaltest du sie ein claude  einstellungen  funktionen  codeausfuehrung und dateierstellung einschalten in neueren versionen heisst es dateien erstellen und bearbeiten anpassen  faehigkeiten  eine beispielfaehigkeit per schalter einschalten z b canvasdesign dann ganz normal fragen claude nimmt den passenden skill von selbst diese skills lohnen sich canvasdesignplakate und kunstwerke als png oder pdf algorithmicartkunst aus mustern und formen die sich bewegen themefactorypassende farben und schriften fuer folien und dokumente slackgifcreatorkleine animierte gifs skillcreatorhilft dir eigene skills zu bauen pdf  docx  xlsx  pptxpdf word excel powerpoint  nutzt claude automatisch probier diese saetze gestalte ein plakat fuer unser sommerfest samstag 12 juli ab 15 uhr mit musik und grillkopieren mach mir ein kleines animiertes gif eine katze die winktkopieren wichtig fremde skills nur aus sicheren quellen hochladen z b direkt von anthropic ein skill gibt claude anweisungen und kann code ausfuehren gibt es auch im kostenlosen tarif menues koennen sich aendern quelle supportclaudecom stand dezember 2026"><a href="#skills"><span class="wort">SKILLS</span><strong>Gratis-Skills für <span class="g">Claude.</span></strong><span class="kurz">Skills sind Anleitungen, die Claude neue Fähigkeiten beibringen. Anthropic stellt sie kostenlos auf GitHub: github.com/anthropics/skills – Schritte geprüft in der Claude-Hilfe.</span><img src="bild/v22.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="besser" data-w="befehle" data-s="befehle 15 saetze die alles aendern einfach ans ende deiner frage setzen funktioniert in jeder ki 1erklaer es mir wie einem zehnjaehrigenendlich verstaendlich2stell mir erst drei fragen bevor du antwortestdie antwort passt viel besser3sei kritisch was spricht dagegenkeine schoenrederei4gib mir drei variantendu waehlst die beste5schreib es so wie ein mensch es sagen wuerdeklingt nicht nach ki6pruef deine antwort auf fehlerdie ki verbessert sich selbst7fass das in drei saetzen zusammenfuer lange texte und briefe8mach daraus eine schrittfuerschrittanleitungperfekt zum nachmachen9stell das als tabelle darzum vergleichen z b preise10du bist ein erfahrener beruf was raetst du mirantwort aus profisicht11was habe ich vergessen zu fragenfindet blinde flecken12gib mir ein beispiel aus dem alltagmacht schwieriges greifbar13sag mir wenn du dir nicht sicher bistweniger erfundenes14schreib das halb so langkurz und klar15erklaer mir auch warumdu lernst mit"><a href="#befehle"><span class="wort">BEFEHLE</span><strong>15 Sätze, die <span class="g">alles ändern.</span></strong><span class="kurz">Einfach ans Ende deiner Frage setzen. Funktioniert in jeder KI.</span><img src="bild/v08.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+<li data-k="daten" data-w="privat" data-s="privat deine daten aus dem netz holen 3 schritte mit chatgpt kopieren klammern ausfuellen abschicken 1  suchen lassenbei chatgpt die websuche einschalten  suche dann durchsuche das internet nach meinem namen vorname nachname und meiner stadt stadt liste jede seite mit adresse oder telefonnummer und den link zum loeschenkopieren 2  loeschantrag schreiben schreib mir fuer jede seite einen loeschantrag nach art 17 dsgvo mit betreff kurz und hoeflich bitte um bestaetigung innerhalb eines monatskopieren 3  automatisch mit chatgpt plus aagentenmodusoeffne die seiten aus der liste fuelle die formulare zum entfernen aus und frag mich bevor du etwas abschickstkopieren baufgabe anlegenpruef jeden monat ob meine daten wieder im netz auftauchen und sag mir bescheidkopieren gut zu wissen nur fuer dich selbst  nie nach anderen menschen suchen lassen firmen muessen in der regel innerhalb eines monats antworten art 12 dsgvo keine antwort beschwerde bei der datenschutzbehoerde deines bundeslandes die ki kann sich irren links und treffer immer selbst pruefen"><a href="#privat"><span class="wort">PRIVAT</span><strong>Deine Daten <span class="g">aus dem Netz holen.</span></strong><span class="kurz">3 Schritte mit ChatGPT. Kopieren, [Klammern] ausfüllen, abschicken.</span><img src="bild/v07.jpg" alt="" width="520" height="300" loading="lazy"></a></li>
+</ul></section>
+<article id="b-privat" data-t="Deine Daten aus dem Netz holen." hidden><span class="wort">PRIVAT</span><h2 tabindex="-1">Deine Daten <span class="g">aus dem Netz holen.</span></h2><p class="lead">3 Schritte mit ChatGPT. Kopieren, <b>[Klammern] ausfüllen</b>, abschicken.</p><div class="tun"><a class="knopf sichern" href="bild/07.png" download="Spickzettel PRIVAT.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>1 · Suchen lassen</h3><div class="s">Bei ChatGPT die <b>Websuche</b> einschalten (🌐 „Suche“), dann:</div>
+<div class="prompt"><p>Durchsuche das Internet nach meinem Namen [Vorname Nachname] und meiner Stadt [Stadt]. Liste jede Seite mit Adresse oder Telefonnummer und den Link zum Löschen.</p><button class="kop" type="button">Kopieren</button></div></div>
+<div class="card"><h3>2 · Löschantrag schreiben</h3>
+<div class="prompt"><p>Schreib mir für jede Seite einen Löschantrag nach Art. 17 DSGVO. Mit Betreff, kurz und höflich. Bitte um Bestätigung innerhalb eines Monats.</p><button class="kop" type="button">Kopieren</button></div></div>
+<div class="card"><h3>3 · Automatisch (mit ChatGPT Plus)</h3>
+<div class="step"><div class="n">A</div><div><div class="t">Agentenmodus:</div><div class="prompt"><p>Öffne die Seiten aus der Liste, fülle die Formulare zum Entfernen aus und frag mich, bevor du etwas abschickst.</p><button class="kop" type="button">Kopieren</button></div></div></div>
+<div class="step"><div class="n">B</div><div><div class="t">Aufgabe anlegen:</div><div class="prompt"><p>Prüf jeden Monat, ob meine Daten wieder im Netz auftauchen, und sag mir Bescheid.</p><button class="kop" type="button">Kopieren</button></div></div></div></div>
+<div class="card"><h3>Gut zu wissen</h3><ul class="chk">
+<li><span><b>Nur für dich selbst</b> – nie nach anderen Menschen suchen lassen.</span></li>
+<li><span>Firmen müssen in der Regel <b>innerhalb eines Monats</b> antworten (Art. 12 DSGVO).</span></li>
+<li><span>Keine Antwort? Beschwerde bei der Datenschutz-Behörde deines Bundeslandes.</span></li>
+<li><span>Die KI kann sich irren: Links und Treffer immer selbst prüfen.</span></li></ul></div>
+</article>
+<article id="b-befehle" data-t="15 Sätze, die alles ändern." hidden><span class="wort">BEFEHLE</span><h2 tabindex="-1">15 Sätze, die <span class="g">alles ändern.</span></h2><p class="lead">Einfach ans Ende deiner Frage setzen. <b>Funktioniert in jeder KI.</b></p><div class="tun"><a class="knopf sichern" href="bild/08.png" download="Spickzettel BEFEHLE.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><div class="row"><div class="n">1</div><div><div class="t">„Erklär es mir wie einem Zehnjährigen.“</div><div class="s">Endlich verständlich.</div></div></div><div class="row"><div class="n">2</div><div><div class="t">„Stell mir erst drei Fragen, bevor du antwortest.“</div><div class="s">Die Antwort passt viel besser.</div></div></div><div class="row"><div class="n">3</div><div><div class="t">„Sei kritisch. Was spricht dagegen?“</div><div class="s">Keine Schönrederei.</div></div></div><div class="row"><div class="n">4</div><div><div class="t">„Gib mir drei Varianten.“</div><div class="s">Du wählst die beste.</div></div></div><div class="row"><div class="n">5</div><div><div class="t">„Schreib es so, wie ein Mensch es sagen würde.“</div><div class="s">Klingt nicht nach KI.</div></div></div><div class="row"><div class="n">6</div><div><div class="t">„Prüf deine Antwort auf Fehler.“</div><div class="s">Die KI verbessert sich selbst.</div></div></div><div class="row"><div class="n">7</div><div><div class="t">„Fass das in drei Sätzen zusammen.“</div><div class="s">Für lange Texte und Briefe.</div></div></div><div class="row"><div class="n">8</div><div><div class="t">„Mach daraus eine Schritt-für-Schritt-Anleitung.“</div><div class="s">Perfekt zum Nachmachen.</div></div></div><div class="row"><div class="n">9</div><div><div class="t">„Stell das als Tabelle dar.“</div><div class="s">Zum Vergleichen, z. B. Preise.</div></div></div><div class="row"><div class="n">10</div><div><div class="t">„Du bist ein erfahrener [Beruf]. Was rätst du mir?“</div><div class="s">Antwort aus Profi-Sicht.</div></div></div><div class="row"><div class="n">11</div><div><div class="t">„Was habe ich vergessen zu fragen?“</div><div class="s">Findet blinde Flecken.</div></div></div><div class="row"><div class="n">12</div><div><div class="t">„Gib mir ein Beispiel aus dem Alltag.“</div><div class="s">Macht Schwieriges greifbar.</div></div></div><div class="row"><div class="n">13</div><div><div class="t">„Sag mir, wenn du dir nicht sicher bist.“</div><div class="s">Weniger Erfundenes.</div></div></div><div class="row"><div class="n">14</div><div><div class="t">„Schreib das halb so lang.“</div><div class="s">Kurz und klar.</div></div></div><div class="row"><div class="n">15</div><div><div class="t">„Erklär mir auch, warum.“</div><div class="s">Du lernst mit.</div></div></div></div>
+</article>
+<article id="b-skills" data-t="Gratis-Skills für Claude." hidden><span class="wort">SKILLS</span><h2 tabindex="-1">Gratis-Skills für <span class="g">Claude.</span></h2><p class="lead">Skills sind Anleitungen, die Claude neue Fähigkeiten beibringen. Anthropic stellt sie kostenlos auf GitHub: <b>github.com/anthropics/skills</b> – Schritte <b>geprüft in der Claude-Hilfe.</b></p><div class="tun"><a class="knopf sichern" href="bild/22.png" download="Spickzettel SKILLS.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>So schaltest du sie ein</h3><ul class="chk">
+<li><span>Claude → <b>Einstellungen</b> → <b>Funktionen</b> → <b>„Code-Ausführung und Dateierstellung“</b> einschalten (in neueren Versionen heißt es „Dateien erstellen und bearbeiten“).</span></li>
+<li><span><b>Anpassen</b> → <b>Fähigkeiten</b> → eine Beispiel-Fähigkeit per Schalter einschalten, z. B. <b>canvas-design</b>.</span></li>
+<li><span>Dann ganz normal fragen. Claude nimmt den passenden Skill von selbst.</span></li></ul></div>
+<div class="card"><h3>Diese Skills lohnen sich</h3>
+<div class="sk"><b>canvas-design</b><span>Plakate und Kunstwerke als PNG oder PDF</span></div>
+<div class="sk"><b>algorithmic-art</b><span>Kunst aus Mustern und Formen, die sich bewegen</span></div>
+<div class="sk"><b>theme-factory</b><span>Passende Farben und Schriften für Folien und Dokumente</span></div>
+<div class="sk"><b>slack-gif-creator</b><span>Kleine animierte GIFs</span></div>
+<div class="sk"><b>skill-creator</b><span>Hilft dir, eigene Skills zu bauen</span></div>
+<div class="sk"><b>pdf · docx · xlsx · pptx</b><span>PDF, Word, Excel, PowerPoint – nutzt Claude automatisch</span></div></div>
+<div class="card"><h3>Probier diese Sätze</h3>
+<div class="prompt"><p>Gestalte ein Plakat für unser Sommerfest. Samstag, 12. Juli, ab 15 Uhr, mit Musik und Grill.</p><button class="kop" type="button">Kopieren</button></div>
+<div class="prompt"><p>Mach mir ein kleines animiertes GIF: eine Katze, die winkt.</p><button class="kop" type="button">Kopieren</button></div></div>
+<div class="card"><h3>Wichtig</h3><ul class="chk">
+<li><span>Fremde Skills <b>nur aus sicheren Quellen</b> hochladen, z. B. direkt von Anthropic. Ein Skill gibt Claude Anweisungen und kann Code ausführen.</span></li>
+<li><span>Gibt es auch im kostenlosen Tarif. Menüs können sich ändern. Quelle: support.claude.com (Stand Dezember 2026).</span></li></ul></div>
+</article>
+<article id="b-uhr" data-t="10 Fragen für deine Uhr." hidden><span class="wort">UHR</span><h2 tabindex="-1">10 Fragen für deine <span class="g">Uhr.</span></h2><p class="lead">Einfach auf der Apple Watch fragen – kein Handy, kein Laptop. <b>Kostenlos in jedem Plan, ab watchOS 26.</b></p><div class="tun"><a class="knopf sichern" href="bild/23.png" download="Spickzettel UHR.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>So geht's</h3><ul class="chk">
+<li><span>Am iPhone die <b>neueste Claude-App</b> öffnen und anmelden.</span></li>
+<li><span>Fehlt Claude auf der Uhr? <b>Watch-App am iPhone</b> → Claude → <b>Installieren</b>.</span></li>
+<li><span>Auf der Uhr Claude öffnen → <b>Neue Sitzung</b> → einfach sprechen.</span></li>
+<li><span>Stimme, Sprache und Tempo änderst du in den <b>Einstellungen</b>.</span></li></ul></div>
+<div class="card"><h3>Probier diese 10 Fragen</h3><div class="q"><i>1</i><span>„Was kann ich heute Abend mit Nudeln, Tomaten und Feta kochen?“</span></div><div class="q"><i>2</i><span>„Wie lange muss ein weiches Frühstücksei kochen?“</span></div><div class="q"><i>3</i><span>„Wie viel sind 15 Prozent Trinkgeld von 64 Euro?“</span></div><div class="q"><i>4</i><span>„Übersetze ins Englische: Wo ist der nächste Bahnhof?“</span></div><div class="q"><i>5</i><span>„Gib mir drei Geschenkideen für meine Mutter unter 30 Euro.“</span></div><div class="q"><i>6</i><span>„Wie bekomme ich einen Rotweinfleck aus dem Teppich?“</span></div><div class="q"><i>7</i><span>„Formulier eine kurze, freundliche Absage für morgen Abend.“</span></div><div class="q"><i>8</i><span>„Erklär mir ganz einfach: Was ist eine Cloud?“</span></div><div class="q"><i>9</i><span>„Was steht heute in meinem Kalender?“</span></div><div class="q"><i>10</i><span>„Erzähl einen kurzen Witz für Kinder.“</span></div></div>
+<div class="card"><h3>Gut zu wissen</h3><ul class="chk">
+<li><span>Termine und Erinnerungen kann Claude auf der Uhr <b>nur lesen, nicht anlegen</b>.</span></li>
+<li><span>Etwa <b>alle 14 Tage</b> braucht die Uhr dein iPhone in der Nähe.</span></li>
+<li><span>Nichts Geheimes diktieren: <b>keine Passwörter, PINs oder Kontonummern</b>. Auch die KI kann sich irren.</span></li>
+<li><span>Menüs können sich ändern. Quelle: support.claude.com (Stand Dezember 2026).</span></li></ul></div>
+</article>
+<article id="b-taste" data-t="Alle KI-Tasten." hidden><span class="wort">TASTE</span><h2 tabindex="-1">Alle <span class="g">KI-Tasten.</span></h2><p class="lead">Claude erscheint über jedem Programm – mit einem Doppeltipp. <b>In jedem Plan, auch kostenlos.</b> Geprüft in der Claude-Hilfe.</p><div class="tun"><a class="knopf sichern" href="bild/28.png" download="Spickzettel TASTE.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>Claude-Schnelleingabe (Claude-App für Mac)</h3><ul class="chk">
+<li><span><b>⌥ Optionstaste zweimal tippen</b> → das Claude-Feld erscheint, egal in welchem Programm.</span></li>
+<li><span><b>Rahmen aufziehen</b> (klicken und ziehen) → Claude sieht genau diesen Ausschnitt.</span></li>
+<li><span><b>Fenster anklicken</b> → Claude hängt seinen Inhalt an deine Frage an.</span></li>
+<li><span><b>Feststelltaste</b> → diktieren (vorher einschalten, ab macOS 14).</span></li></ul></div>
+<div class="card"><h3>Taste umstellen</h3><ul class="chk">
+<li><span>Claude › <b>Einstellungen › Desktop-App</b> › „Schnellzugriff-Tastenkombination“: Optionstaste doppeltippen, Optionstaste + Leertaste oder eigene.</span></li></ul></div>
+<div class="card"><h3>ChatGPT</h3><ul class="chk">
+<li><span>Die ChatGPT-App für Mac hat ein eigenes Schnellfenster („Begleitfenster“). Die Taste steht in den Einstellungen der App – je nach Version.</span></li></ul></div>
+<div class="card"><h3>Wichtig</h3><ul class="chk">
+<li><span>Der Mac fragt nach Erlaubnis: <b>Bildschirmaufnahme</b> und <b>Bedienungshilfen</b> (Systemeinstellungen › Datenschutz & Sicherheit).</span></li>
+<li><span>Ab macOS 12. Menüs können sich ändern. Quelle: support.claude.com (Stand Dezember 2026).</span></li></ul></div>
+</article>
+<article id="b-route" data-t="3 Stopps zur guten Antwort." hidden><span class="wort">ROUTE</span><h2 tabindex="-1">3 Stopps zur <span class="g">guten Antwort.</span></h2><p class="lead">Schreib diese drei Teile in deine Frage – klappt in ChatGPT, Claude und jeder anderen KI. <b>Je genauer, desto besser.</b></p><div class="tun"><a class="knopf sichern" href="bild/29.png" download="Spickzettel ROUTE.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>Stopp 1 · Gib der KI eine Rolle</h3><ul class="chk">
+<li><span>„Du bist ein <b>geduldiger Reiseberater</b>.“ · „Du bist ein <b>Gartenprofi</b>.“ · „Du bist ein <b>freundlicher Koch</b>.“</span></li></ul></div>
+<div class="card"><h3>Stopp 2 · Sag genau, was du willst</h3><ul class="chk">
+<li><span>Wer? Was? Wann? Wie viel? – z. B. „ein <b>ruhiger Tagesausflug</b>, <b>mit dem Zug</b>, <b>zu zweit</b>“.</span></li></ul></div>
+<div class="card"><h3>Stopp 3 · Sag, wie die Antwort aussehen soll</h3><ul class="chk">
+<li><span>„<b>Als Liste mit Uhrzeiten.</b>“ · „<b>Als Tabelle.</b>“ · „<b>In 5 kurzen Sätzen.</b>“</span></li></ul></div>
+<div class="card"><h3>Alles zusammen – zum Abschreiben</h3>
+<div class="prompt"><p>Du bist ein geduldiger Reiseberater. Plane einen ruhigen Tagesausflug mit dem Zug für zwei Personen. Antworte als Liste mit Uhrzeiten.</p><button class="kop" type="button">Kopieren</button></div></div>
+<div class="card"><h3>Passt es noch nicht?</h3><ul class="chk">
+<li><span>Sag einfach, was fehlt: „<b>Kürzer</b>“, „<b>mit Preisen</b>“, „<b>ohne Treppen</b>“. Die KI bessert nach.</span></li></ul></div>
+</article>
+<article id="b-fernseher" data-t="Claude räumt deinen Fernseher auf." hidden><span class="wort">FERNSEHER</span><h2 tabindex="-1">Claude räumt deinen <span class="g">Fernseher auf.</span></h2><p class="lead">Werbung weg, unnütze Apps aus, ein ruhiger neuer Startbildschirm. <b>Claude tippt die Befehle – du musst nicht programmieren.</b></p><div class="tun"><a class="knopf sichern" href="bild/32.png" download="Spickzettel FERNSEHER.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>Das brauchst du</h3><ul class="chk">
+<li><span>Einen Fernseher mit <b>Android TV oder Google TV</b> (steht unter Einstellungen › Über).</span></li>
+<li><span>Einen <b>Computer im selben WLAN</b> und <b>Claude Code</b> (gehört zu einem bezahlten Claude-Abo).</span></li>
+<li><span>Die kostenlose Anleitung <b>CleanYourTV</b>: <a href="https://github.com/Gathin23/cleanyourtv">github.com/Gathin23/cleanyourtv</a> (Datei „PROMPT.md“).</span></li></ul></div>
+<div class="card"><h3>Schritt 1 · Am Fernseher</h3><ul class="chk">
+<li><span><b>Einstellungen › Über</b> › <b>7× auf „Build“</b> drücken → „Du bist jetzt Entwickler“.</span></li>
+<li><span>In den <b>Entwickleroptionen</b>: <b>USB-Debugging</b> (und Netzwerk-Debugging) einschalten.</span></li></ul></div>
+<div class="card"><h3>Schritt 2 · Am Computer</h3><ul class="chk">
+<li><span><b>Claude Code</b> öffnen, den Text aus <b>PROMPT.md</b> einfügen und dein <b>Fernseher-Modell</b> dazuschreiben.</span></li></ul></div>
+<div class="card"><h3>Schritt 3 bis 5</h3><ul class="chk">
+<li class="num"><b class="n">3</b><span>Am Fernseher erscheint „Debugging zulassen?“ → <b>Zulassen</b>.</span></li>
+<li class="num"><b class="n">4</b><span>Claude fragt, welche Apps du <b>wirklich</b> nutzt → einfach abhaken.</span></li>
+<li class="num"><b class="n">5</b><span>Claude schaltet Werbung und unnütze Apps <b>ab (nicht gelöscht)</b> und baut den neuen Startbildschirm. Dauer: ca. 15 Minuten.</span></li></ul></div>
+<div class="card"><h3>Danach</h3><ul class="chk">
+<li><span><b>Debugging wieder ausschalten</b> (Entwickleroptionen). Zurück geht es jederzeit über die Fernseher-Einstellungen.</span></li></ul></div>
+<div class="card"><h3>Gut zu wissen</h3><ul class="chk">
+<li><span>Fire TV: nur Werbung und Apps abschalten. Andere Fernseher-Systeme werden laut Projekt nicht unterstützt. Stand Dezember 2026.</span></li></ul></div>
+</article>
+<article id="b-foto" data-t="Räumliche Szenen." hidden><span class="wort">FOTO</span><h2 tabindex="-1">Räumliche <span class="g">Szenen.</span></h2><p class="lead">Aus einem flachen Foto wird ein Bild mit Tiefe – <b>mit KI</b>. Geprüft in der Apple-Hilfe.</p><div class="tun"><a class="knopf sichern" href="bild/31.png" download="Spickzettel FOTO.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>Apple Vision Pro (ab visionOS 26)</h3><ul class="chk">
+<li class="num"><b class="n">1</b><span>In der Brille die <b>Fotos-App</b> öffnen und ein Foto antippen.</span></li>
+<li class="num"><b class="n">2</b><span>Oben rechts auf den Knopf für <b>räumliche Szenen</b> tippen.</span></li>
+<li class="num"><b class="n">3</b><span>Kopf bewegen – das Bild bewegt sich mit. Nochmal tippen = wieder flach.</span></li></ul></div>
+<div class="card"><h3>iPhone (ab iOS 26)</h3><ul class="chk">
+<li><span><b>Fotos-App:</b> Foto öffnen, Symbol für räumliche Szene antippen, iPhone leicht neigen.</span></li>
+<li><span><b>Sperrbildschirm:</b> beim Hintergrund-Foto die räumliche Szene einschalten (bei passenden Fotos).</span></li></ul></div>
+<div class="card"><h3>So klappt es am besten</h3><ul class="chk">
+<li><span>Eine <b>klare Person vorne</b>, Hintergrund dahinter – z. B. Familie am See.</span></li>
+<li><span>Wichtig: Die KI <b>ergänzt Bildteile</b>, die es im Original nicht gibt.</span></li></ul></div>
+<div class="card"><h3>Gut zu wissen</h3><ul class="chk">
+<li><span>Quelle: support.apple.com (Räumliche Szenen, Stand Dezember 2026). Menüs können sich mit Updates ändern.</span></li></ul></div>
+</article>
+<article id="b-reels" data-t="Claude baut deine Reels." hidden><span class="wort">REELS</span><h2 tabindex="-1">Claude baut <span class="g">deine Reels.</span></h2><p class="lead">Mehrere Helfer arbeiten gleichzeitig, du schaust am Ende drüber. <b>So geht es Schritt für Schritt.</b></p><div class="tun"><a class="knopf sichern" href="bild/34.png" download="Spickzettel REELS.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>Das brauchst du</h3><ul class="chk">
+<li><span>Die <b>Claude-App</b> für Mac oder Windows (<a href="https://claude.com/download">https://claude.com/download</a>) und ein <b>bezahltes Abo</b>, z.&nbsp;B. Pro. Im Gratis-Tarif ist Claude Code nicht dabei.</span></li>
+<li><span>Einen <b>Ordner</b> mit deinen Clips, Fotos und Ideen.</span></li></ul></div>
+<div class="card"><h3>So startest du</h3><ul class="chk">
+<li class="num"><b class="n">1</b><span>Claude-App öffnen → zum Bereich <b>„Code“</b> wechseln → deinen Ordner auswählen.</span></li>
+<li class="num"><b class="n">2</b><span>Den Auftrag unten eintippen und [ ] ausfüllen.</span></li>
+<li class="num"><b class="n">3</b><span>Claude fragt, bevor es etwas ändert. Lies kurz mit und erlaube nur, was du verstehst.</span></li></ul></div>
+<div class="card"><h3>Der Auftrag</h3><div class="prompt"><p>„Bau mir aus diesem Ordner <b>[3]</b> Reels im Hochformat (1080 × 1920), je <b>[30]</b> Sekunden. Thema: <b>[…]</b>. Für wen: <b>[…]</b>.<br>
+Zeig mir zuerst für jedes Reel den ersten Satz und den Ablauf. <b>Warte auf mein Okay.</b><br>
+Starte danach mehrere Helfer gleichzeitig, einen pro Reel: Pausen rausschneiden, Untertitel Wort für Wort, Musik leiser unter die Stimme.<br>
+Zum Schluss prüft ein eigener Helfer jedes Reel Bild für Bild: Verdeckt Text ein Gesicht? Stimmen die Untertitel? Fehler gleich reparieren. Sag mir ehrlich, was nicht geklappt hat.“</p><button class="kop" type="button">Kopieren</button></div></div>
+<div class="card"><h3>Ehrlich gesagt</h3><ul class="chk">
+<li><span><b>Stimme und Musik</b> kommen nicht von Claude selbst. Sprich selbst ein oder nutze z.&nbsp;B. ElevenLabs. Nimm nur Musik, die du verwenden darfst.</span></li>
+<li><span>Es dauert <b>länger als im Video</b>, und der erste Versuch ist selten perfekt. Sag dann genau, was anders sein soll.</span></li>
+<li><span>Viele Helfer verbrauchen dein <b>Abo-Limit schneller</b>. Fang mit 1 bis 3 Reels an.</span></li>
+<li><span>Mit KI gemacht? Beim Posten <b>„KI-generierte Inhalte“</b> einschalten.</span></li></ul></div>
+</article>
+<article id="b-speicher" data-t="Was ChatGPT speichert." hidden><span class="wort">SPEICHER</span><h2 tabindex="-1">Was ChatGPT <span class="g">speichert.</span></h2><p class="lead">ChatGPT kann sich Dinge über dich merken. Mit diesen Schaltern bestimmst du selbst. <b>Geprüft in der OpenAI-Hilfe.</b></p><div class="tun"><a class="knopf sichern" href="bild/30.png" download="Spickzettel SPEICHER.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p>
+<div class="card"><h3>1. Erinnerungen ansehen und löschen</h3><ul class="chk">
+<li><span><b>Einstellungen › Personalisierung</b> › Erinnerungen (Gedächtnis) verwalten – einzelne Einträge löschen.</span></li>
+<li><span>Oder ChatGPT schreiben: <b>„Vergiss, dass …“</b></span></li>
+<li><span>Wichtig: <b>Einen Chat löschen löscht eine gespeicherte Erinnerung nicht unbedingt.</b></span></li></ul></div>
+<div class="card"><h3>2. Alte Chats nicht mitlesen lassen</h3><ul class="chk">
+<li><span><b>Einstellungen › Personalisierung › Erinnerung:</b> der Schalter für den <b>Chatverlauf</b> (in der OpenAI-Hilfe „Chatverlauf berücksichtigen“, englisch „Reference chat history“).</span></li>
+<li><span>In der EU ist er anfangs <b>aus</b>. Hast du ihn eingeschaltet und schaltest ihn wieder aus, wird das daraus Gelernte <b>innerhalb von 30 Tagen</b> gelöscht. Deine Chats selbst bleiben.</span></li></ul></div>
+<div class="card"><h3>3. Nicht fürs Training nutzen</h3><ul class="chk">
+<li><span><b>Einstellungen › Datenkontrollen</b> › „<b>Das Modell für alle verbessern</b>“ ausschalten. Bei Free, Plus und Pro ist es normalerweise an.</span></li></ul></div>
+<div class="card"><h3>Für Privates: temporärer Chat</h3><ul class="chk">
+<li><span>Kein Verlauf, keine Erinnerungen, kein Training. OpenAI kann eine Kopie <b>bis zu 30 Tage</b> aus Sicherheitsgründen aufbewahren.</span></li></ul></div>
+<div class="card"><h3>Gut zu wissen</h3><ul class="chk">
+<li><span>Menü-Namen können je nach App-Version etwas anders heißen. Quelle: help.openai.com (Memory, Data Controls, Temporary Chat – Stand Dezember 2026).</span></li></ul></div>
+</article>
+<article id="b-welten" data-t="Claude baut Filmwelten." hidden><span class="wort">1 BIS 9</span><h2 tabindex="-1">Claude baut <span class="g">Filmwelten.</span></h2><p class="lead">Such dir eine Nummer aus und häng den Satz an deine Idee an.</p><div class="tun"><a class="knopf sichern" href="bild/35.png" download="Spickzettel WELTEN.png">Als Bild speichern</a><a class="zur" href="#start">Alle Spickzettel</a></div><p class="melde" role="status"></p><div class="card"><h3>So fängst du an</h3><div class="prompt"><p>„Programmier mir eine kurze Animation als Webseite, Hochformat, 10 Sekunden, als Endlosschleife. Zu sehen ist: <b>[deine Idee, z. B. eine Rakete mit einer Katze]</b>. Der Stil: <b>[Satz 1 bis 9]</b>.“</p><button class="kop" type="button">Kopieren</button></div></div><div class="card"><h3>Die 9 Stile</h3><div><div class="step"><b class="n">1</b><span><b>Papier:</b> „… wie aus buntem Papier ausgeschnitten, mehrere Schichten, weiche Schatten, leicht ruckelig wie Stop-Motion.“</span></div><div class="step"><b class="n">2</b><span><b>Kreide:</b> „… mit Kreide auf eine grüne Schultafel gezeichnet, die Linien malen sich nach und nach selbst.“</span></div><div class="step"><b class="n">3</b><span><b>Pixel:</b> „… wie ein altes Videospiel: grobe Pixel, wenige Farben, Punktestand und Münzen.“</span></div><div class="step"><b class="n">4</b><span><b>Knete:</b> „… in 3D aus Knete, mit Fingerabdrücken, kleinen Dellen und warmem Licht.“</span></div><div class="step"><b class="n">5</b><span><b>Comic:</b> „… wie ein Comic: dicke schwarze Linien, Rasterpunkte und große Wörter wie WUSCH!.“</span></div><div class="step"><b class="n">6</b><span><b>Neon:</b> „… nur aus leuchtenden Neonröhren vor Schwarz, Flug durch einen Lichttunnel.“</span></div><div class="step"><b class="n">7</b><span><b>Ölbild:</b> „… wie ein altes Ölgemälde mit sichtbaren Pinselstrichen und wirbelndem Sternenhimmel.“</span></div><div class="step"><b class="n">8</b><span><b>Glas:</b> „… in 3D aus buntem, durchsichtigem Glas auf hellem Hintergrund mit Lichtbrechung.“</span></div><div class="step"><b class="n">9</b><span><b>Kino:</b> „… in 3D wie im Kinofilm: echtes Metall, hartes Sonnenlicht, Staub, Kamera fährt langsam herum.“</span></div></div></div><div class="card"><h3>Ehrlich gesagt</h3><ul class="chk"><li><span>Eine <b>einfache Animation</b> kannst du direkt in der Claude-App ausprobieren (<a href="https://claude.ai">https://claude.ai</a>).</span></li><li><span>So aufwendig wie im Video wird es nicht mit einem Satz. Dafür hat Claude Code <b>lange gearbeitet</b> und vieles mehrmals verbessert. Claude Code gibt es nur im bezahlten Abo.</span></li><li><span>Gefällt dir etwas nicht? Sag <b>genau, was</b>: „Der Hintergrund ist zu dunkel“ statt „Mach es schöner“.</span></li></ul></div></article>
+<article id="b-impressum" class="recht" data-t="Impressum" hidden><h2 tabindex="-1">Impressum</h2><p>Kim Neufang<br>Sebachstrasse 48<br>66539 Neunkirchen</p><p>E-Mail: <a href="mailto:neufangkim87@gmail.com">neufangkim87@gmail.com</a></p><p>Verantwortlich für den Inhalt: Kim Neufang, Anschrift wie oben.</p><p>Dieses Impressum gilt auch für den TikTok-Kanal <a href="https://www.tiktok.com/@einfach.ki.de">Einfach KI!</a></p><div class="tun"><a class="zur" href="#start">Alle Spickzettel</a></div></article>
+<article id="b-datenschutz" class="recht" data-t="Datenschutz" hidden><h2 tabindex="-1">Datenschutz</h2><p class="lead">Diese Seite setzt keine Cookies. Du musst dich nicht anmelden und nichts von dir eingeben.</p>
+<h3>Wer ist verantwortlich?</h3><p>Kim Neufang, Anschrift und E-Mail stehen im <a href="#impressum">Impressum</a>.</p>
+<h3>Wo liegt die Seite?</h3><p>Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc. in den USA. Beim Aufruf speichert GitHub deine IP-Adresse aus Sicherheitsgründen. Ohne diese Übertragung kann die Seite nicht angezeigt werden. Grundlage ist das berechtigte Interesse an einer sicheren und erreichbaren Seite (Art. 6 Abs. 1 Buchst. f DSGVO). Mehr dazu: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz bei GitHub</a></p>
+<h3>Wie werden Besucher gezählt?</h3><p>Die Besucherzahl kommt von GoatCounter. Gezählt wird, wie oft die Seite und die einzelnen Spickzettel geöffnet werden, dazu zusammengefasst Browser, Betriebssystem und Land. Deine IP-Adresse und die Kennung deines Browsers bleiben höchstens acht Stunden im Arbeitsspeicher, damit du nicht doppelt gezählt wirst. Sie werden nicht dauerhaft gespeichert. Die Server stehen in Deutschland und Finnland. Grundlage ist das berechtigte Interesse, zu sehen, welche Spickzettel gebraucht werden (Art. 6 Abs. 1 Buchst. f DSGVO). Mehr dazu: <a href="https://www.goatcounter.com/help/privacy">Datenschutz bei GoatCounter</a></p>
+<h3>Was passiert mit dem Wort, das ich eintippe?</h3><p>Es bleibt auf deinem Gerät. Gezählt wird nur, welcher Spickzettel danach aufgeht.</p>
+<h3>Deine Rechte</h3><p>Du kannst Auskunft über deine Daten verlangen und sie berichtigen, löschen oder einschränken lassen. Du kannst der Verarbeitung widersprechen und dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreib dafür an die E-Mail-Adresse im Impressum.</p><div class="tun"><a class="zur" href="#start">Alle Spickzettel</a></div></article>
+<section id="zahlen" hidden><h2 tabindex="-1">Deine Besucher</h2><p class="lead" id="zstand" role="status"></p><dl id="zgross"></dl><h3>Welche Spickzettel geöffnet wurden</h3><ol id="zliste"></ol><div class="tun"><a class="zur" href="#start">Alle Spickzettel</a></div></section>
+</main>
+<footer><p>KI kann sich irren. Prüf wichtige Dinge immer noch einmal selbst. Menüs können sich ändern, Stand Dezember 2026.</p><p><a href="https://www.tiktok.com/@einfach.ki.de">Einfach KI! auf TikTok</a></p><p class="fuss"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></p></footer>
+<script>{
+const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
+const glatt=s=>s.toLowerCase().normalize("NFC").replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").replace(/[^a-z0-9 ]/g,"").trim();
+const feld=$("#wort"),lis=$$("#liste li"),leer=$(".leerm"),blatt=$$("article");let kat="",oben=0,war=false;
+const filter=()=>{const w=glatt(feld.value).split(/ +/).filter(Boolean);let n=0;for(const l of lis){const an=(!kat||l.dataset.k===kat)&&w.every(x=>l.dataset.s.includes(x));l.hidden=!an;n+=an}leer.hidden=n>0;leer.textContent=n?"":"Dazu habe ich keinen Spickzettel gefunden. Schau noch einmal, wie das Wort im Video geschrieben war, oder wähl „Alle“."};
+// Besucherzähler: GoatCounter ohne Cookies und ohne fremdes Skript. "/besuch" = ein Besucher, "/wort" = Spickzettel geöffnet. Kims Übersicht: #besucher (dieses Gerät zählt danach nicht mehr mit)
+const ECHT=location.hostname==="ki-spickzettel.github.io",ZK="ki-spickzettel",ZU="https://"+ZK+".goatcounter.com/",schon=new Set(),ruhe=x=>{try{if(x)localStorage.setItem("nichtzaehlen","1");return localStorage.getItem("nichtzaehlen")}catch{return null}};
+const zaehl=p=>{if(!ZK||schon.has(p)||ruhe()||!ECHT)return;schon.add(p);new Image().src=ZU+"count?p="+encodeURIComponent("/"+p)+"&rnd="+Math.random().toString(36).slice(2)};
+const hol=async p=>{const r=await fetch(ZU+"counter/"+encodeURIComponent("/"+p)+".json");if(r.status===404)return 0;if(!r.ok)throw 0;return+String((await r.json()).count).replace(/\D/g,"")||0};
+const zahlen=async()=>{ruhe(1);const st=$("#zstand"),g=$("#zgross"),l=$("#zliste");if(!ZK||!ECHT){st.textContent="Der Zähler startet, sobald die Seite öffentlich ist.";g.hidden=l.hidden=$("#zahlen h3").hidden=true;return}
+st.textContent="Die Zahlen werden geholt.";try{const w=[await hol("besuch")],s=await Promise.all(lis.map(async x=>[$(".wort",x).textContent,await hol($("a",x).getAttribute("href").slice(1))]));
+g.replaceChildren(...["Besucher insgesamt"].map((t,i)=>{const b=document.createElement("div"),dt=document.createElement("dt"),dd=document.createElement("dd");dt.textContent=t;dd.textContent=w[i].toLocaleString("de-DE");b.append(dt,dd);return b}));
+l.replaceChildren(...s.sort((a,b)=>b[1]-a[1]).map(([t,n])=>{const li=document.createElement("li"),a=document.createElement("span"),b=document.createElement("b");a.className="wort";a.textContent=t;b.textContent=n.toLocaleString("de-DE");li.append(a,b);return li}));st.textContent="Neue Besucher erscheinen hier mit bis zu vier Stunden Verzögerung."}catch{st.textContent="Die Zahlen sind gerade nicht erreichbar. Lade die Seite später noch einmal."}};
+const zeig=()=>{const h=location.hash.slice(1),z=h==="besucher",a=z?$("#zahlen"):h&&document.getElementById("b-"+h);$("#zahlen").hidden=!z;if(z)zahlen();else{zaehl("besuch");if(a&&!a.classList.contains("recht"))zaehl(h)}for(const b of blatt)b.hidden=b!==a;if(a&&!war)oben=scrollY;$("#start").hidden=!!a;if(a){scrollTo(0,0);$("h2",a).focus({preventScroll:true})}else if(war)scrollTo(0,oben);war=!!a};
+const waehl=k=>{kat=k;for(const x of $$(".kat button"))x.setAttribute("aria-pressed",x.dataset.k===k);filter()};
+addEventListener("hashchange",zeig);
+feld.addEventListener("input",()=>{if(kat)waehl("");else filter()});
+$("#f").addEventListener("submit",e=>{e.preventDefault();const w=glatt(feld.value).replace(/ /g,"");if(!w){feld.focus();return}const t=lis.filter(l=>l.dataset.w===(/^[1-9]$|^1bis9$/.test(w)?"welten":w));feld.blur();if(t.length===1){feld.value="";filter();location.hash=$("a",t[0]).getAttribute("href")}else{if(t.length){for(const l of lis)l.hidden=!t.includes(l)}$(".kat").scrollIntoView({block:"start"})}});
+for(const b of $$(".kat button"))b.addEventListener("click",()=>{feld.value="";waehl(b.dataset.k)});
+document.addEventListener("click",async e=>{const b=e.target.closest(".kop");if(b){const p=$("p",b.parentNode),t=p.innerText.trim().replace(/^„([\s\S]*)“$/,"$1");try{await navigator.clipboard.writeText(t);b.textContent="Kopiert"}catch{const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Markiert, jetzt kopieren"}setTimeout(()=>b.textContent="Kopieren",2500)}
+const a=e.target.closest(".sichern");if(a&&laden){e.preventDefault();const m=$(".melde",a.closest("article"));try{const d=await(await fetch(a.getAttribute("href"))).blob();await laden.save({filename:a.download,data:d});m.textContent="Gespeichert."}catch{m.textContent="Das Bild wurde nicht gespeichert. Tipp noch einmal auf den Knopf."}}});
+let laden=null;if(window.claude?.use)window.claude.use("downloads").then(d=>laden=d).catch(()=>{});
+if(ZK&&ECHT)hol("besuch").then(n=>$("#gesamt b").textContent=n.toLocaleString("de-DE")).catch(()=>$("#gesamt").hidden=true);
+zeig();
+}</script></body></html>
